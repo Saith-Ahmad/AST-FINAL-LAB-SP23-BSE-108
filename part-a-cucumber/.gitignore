@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NOTE: the generated HTML/JSON reports go to ./reports (not target/),
+# so they are committed to the repository as required by Task 2F.

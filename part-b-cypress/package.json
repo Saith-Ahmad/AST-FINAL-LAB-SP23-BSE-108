@@ -1,0 +1,25 @@
+{
+  "name": "part-b-cypress-e2e",
+  "version": "1.0.0",
+  "description": "Part B - Cypress End-to-End (E2E) Testing suite for SauceDemo (CSE482 Automated Software Testing)",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run",
+    "test:task1": "cypress run --spec \"cypress/e2e/task1/**/*.cy.js\"",
+    "test:task2": "cypress run --spec \"cypress/e2e/task2/**/*.cy.js\"",
+    "test:login": "cypress run --spec \"cypress/e2e/task1/login.cy.js\""
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "saucedemo",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.15.0"
+  }
+}
